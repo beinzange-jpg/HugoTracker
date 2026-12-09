@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "hugotracker",
+  "version": "1.0.0",
+  "name": "HugoSMP Economy Tracker",
+  "description": "Trackt Einnahmen, Ausgaben, Spieler und Items auf HugoSMP.",
+  "authors": ["Du"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.hugotracker.HugoEconomyTracker"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
